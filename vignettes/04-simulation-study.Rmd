@@ -85,3 +85,5 @@ Run `analysis/02_sim_study.R` for 20 repetitions of all six scenarios (about 20 
 2. Add `"all_injuries"` to the scenario list. Which table shows the facility-level method failing?
 3. Why do we report the median and the 10th to 90th percentile range of RMSE, not just one number?
 4. Write down one scenario that is not in `ewars_scenarios()` which you think is realistic for Gaza, and build it by editing a copy of an existing one.
+
+Next: *Results of the full simulation study*, which shows 100 repetitions of every scenario.
