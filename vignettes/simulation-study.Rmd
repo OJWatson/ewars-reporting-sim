@@ -1,8 +1,8 @@
 ---
-title: "Running a simulation study"
+title: "4. Running a simulation study"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Running a simulation study}
+  %\VignetteIndexEntry{4. Running a simulation study}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

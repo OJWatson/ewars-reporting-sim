@@ -1,0 +1,39 @@
+url: https://ojwatson.github.io/ewars-reporting-sim/
+template:
+  bootstrap: 5
+
+reference:
+  - title: The simulated world
+    contents:
+      - ewars_names
+      - ewars_weeks
+      - ewars_holidays
+      - pop_shares
+      - conflict_z
+      - ewars_scenarios
+      - simulate_ewars
+  - title: Four ways to estimate the trend
+    contents:
+      - est_naive
+      - est_completeness
+      - est_national_model
+      - est_site_model
+  - title: Running and scoring the study
+    contents:
+      - score
+      - run_one
+      - run_chunk
+      - summarise_study
+  - title: Package
+    contents:
+      - ewarssim-package
+
+articles:
+  - title: Guides, in order
+    navbar: ~
+    contents:
+      - the-problem
+      - simulating-data
+      - four-estimators
+      - simulation-study
+      - simulation-results

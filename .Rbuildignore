@@ -2,3 +2,12 @@
 ^README\.md$
 ^LICENSE\.md$
 ^\.git
+^\.github$
+^NEWS\.md$
+^_pkgdown\.yml$
+^docs$
+^doc$
+^Meta$
+^pkgdown$
+^README\.Rmd$
+^HANDOVER\.md$

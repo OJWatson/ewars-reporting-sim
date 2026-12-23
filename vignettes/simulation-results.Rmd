@@ -1,8 +1,8 @@
 ---
-title: "Results of the full simulation study"
+title: "5. Results of the full simulation study"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Results of the full simulation study}
+  %\VignetteIndexEntry{5. Results of the full simulation study}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -219,9 +219,11 @@ The national model's line is flatter than the truth: it has taken out the confli
 
 ## What this means for the Gaza data
 
+The real data we have are the Gaza-wide weekly totals in the WHO bulletins; clinic-by-clinic counts are not available. So:
+
 1. **The Gaza-wide weekly totals in the WHO bulletins cannot separate a conflict effect on reporting from a conflict effect on disease.** A model fitted to them gives a number, but in our simulation that number was wrong in exactly the way that matters. This is a result, not a failure: it tells us what the bulletins can and cannot say.
 2. **Holiday dips can be removed reliably**, because they affect reporting in a way that does not depend on conflict.
-3. **Clinic-by-clinic counts, with the total number of consultations at each clinic, would let us separate the two**, as long as conflict does not also bring in many extra visits for other reasons. Injury counts, if reported, could be used to check this.
+3. **What would be needed to separate the two is clinic-by-clinic counts, with the total number of consultations at each clinic.** The facility-level model shows this works, as long as conflict does not also bring in many extra visits for other reasons (injury counts, if reported, could check this). These data are not available for Gaza, so this is a statement of what future surveillance should collect and share, not an analysis we can run.
 4. Completeness (the share of expected forms that arrived) is worth correcting for, but on its own it misses people who never reached a facility.
 
 ## Limits of the study

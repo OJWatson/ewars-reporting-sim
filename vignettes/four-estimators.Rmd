@@ -1,8 +1,8 @@
 ---
-title: "Four ways to estimate the true trend"
+title: "3. Four ways to estimate the true trend"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Four ways to estimate the true trend}
+  %\VignetteIndexEntry{3. Four ways to estimate the true trend}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

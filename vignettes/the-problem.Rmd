@@ -1,8 +1,8 @@
 ---
-title: "What problem are we solving?"
+title: "1. What problem are we solving?"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{What problem are we solving?}
+  %\VignetteIndexEntry{1. What problem are we solving?}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -60,6 +60,8 @@ This gives 90, 90, 90: a flat line. Real disease doubled and the reports show no
 ## How a study can help
 
 We do not know the truth in real data. So we **make up** a world where we do know it: we choose how many true cases there are and exactly how conflict affects reporting. We then produce fake forms, hand them to each method, and see whether the method finds the truth we hid. That is a **simulation study**, and the rest of these vignettes build one.
+
+This project is **only** a simulation study. Clinic-by-clinic EWARS counts from Gaza are not available to us; what is public is the Gaza-wide weekly totals printed in the WHO situation reports. So the simulation does two jobs: it shows what those national totals can and cannot tell us, and it shows what kind of data, if it existed, would answer the question properly.
 
 ## Try this
 

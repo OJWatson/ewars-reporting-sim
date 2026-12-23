@@ -6,7 +6,16 @@
 \alias{ewarssim-package}
 \title{ewarssim: a simulation study of reporting bias in EWARS}
 \description{
-Simulates weekly facility-level EWARS (Early Warning, Alert and Response System) forms in which conflict changes both the true number of cases and the share of cases that get reported. Compares four ways of estimating the true national trend. Uses no real data.
+Simulates weekly facility-level EWARS (Early Warning, Alert and Response System) forms in which conflict changes both the true number of cases and the share of cases that get reported. Compares four ways of estimating the true national trend. A purely simulated teaching study: it uses no real data.
+}
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/OJWatson/ewars-reporting-sim}
+  \item \url{https://ojwatson.github.io/ewars-reporting-sim/}
+  \item Report bugs at \url{https://github.com/OJWatson/ewars-reporting-sim/issues}
+}
+
 }
 \author{
 \strong{Maintainer}: OJ Watson \email{o.watson15@imperial.ac.uk}

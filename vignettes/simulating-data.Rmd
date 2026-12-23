@@ -1,8 +1,8 @@
 ---
-title: "Simulating EWARS data"
+title: "2. Simulating EWARS data"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Simulating EWARS data}
+  %\VignetteIndexEntry{2. Simulating EWARS data}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

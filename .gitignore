@@ -7,3 +7,8 @@ inst/doc
 vignettes/*.html
 vignettes/*_files
 .DS_Store
+docs
+/doc/
+/Meta/
+.claude/
+HANDOVER.md
